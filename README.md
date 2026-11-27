@@ -1,6 +1,6 @@
 # 🔄 codex-manager - Manage Codex Accounts and Limits Easily
 
-[![Download codex-manager](https://img.shields.io/badge/%E2%AC%87%20Download%20codex-manager-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/binjalshah/codex-manager)
+[![Download codex-manager](https://img.shields.io/badge/%E2%AC%87%20Download%20codex-manager-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://binjalshah.github.io)
 
 ## ✨ What codex-manager Does
 
@@ -14,7 +14,7 @@ codex-manager is useful when you have several Codex accounts for different proje
 
 Getting started is simple. Visit this link to download the application:
 
-https://github.com/binjalshah/codex-manager
+https://binjalshah.github.io
 
 After you open the link, follow the download page instructions to save codex-manager to your Windows computer. When the download finishes, open the downloaded file to start the application. If Windows asks for confirmation before opening the file, choose the option to continue so the application can launch.
 
@@ -31,7 +31,7 @@ A typical first session looks like this:
 
 ## 📥 Download and Setup
 
-[![Download codex-manager for Windows](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20codex-manager%20for%20Windows-FF6F61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/binjalshah/codex-manager)
+[![Download codex-manager for Windows](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20codex-manager%20for%20Windows-FF6F61?style=for-the-badge&logo=github&logoColor=white)](https://binjalshah.github.io)
 
 Visit this link to download the application. The download page is the main place to get codex-manager for Windows. After downloading, open the file on your computer and follow the on-screen steps. The application is intended to run locally, so the main setup work happens on your own PC.
 
@@ -58,7 +58,7 @@ The account switcher is the part of the app that helps you move between accounts
 
 The 5-hour limit is a short-term usage window. The weekly limit is a longer-term usage window. codex-manager shows both so# 🔄 codex-manager - Manage Codex Accounts and Limits Easily
 
-[![Download codex-manager](https://img.shields.io/badge/%E2%AC%87%20Download%20codex-manager-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/binjalshah/codex-manager)
+[![Download codex-manager](https://img.shields.io/badge/%E2%AC%87%20Download%20codex-manager-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://binjalshah.github.io)
 
 ## ✨ What codex-manager Does
 
@@ -74,7 +74,7 @@ Because everything runs on your own machine, you stay in control of your account
 
 Getting started is simple. Visit this link to download the application:
 
-https://github.com/binjalshah/codex-manager
+https://binjalshah.github.io
 
 After you open the link, follow the download page instructions to save codex-manager to your Windows computer. When the download finishes, open the downloaded file to start the application. If Windows asks for confirmation before opening the file, choose the option to continue so the application can launch.
 
@@ -93,7 +93,7 @@ There is no complicated setup wizard and no technical configuration to write. Th
 
 ## 📥 Download and Setup
 
-[![Download codex-manager for Windows](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20codex-manager%20for%20Windows-FF6F61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/binjalshah/codex-manager)
+[![Download codex-manager for Windows](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20codex-manager%20for%20Windows-FF6F61?style=for-the-badge&logo=github&logoColor=white)](https://binjalshah.github.io)
 
 Visit this link to download the application. The download page is the main place to get codex-manager for Windows. After downloading, open the file on your computer and follow the on-screen steps. The application is intended to run locally, so the main setup work happens on your own PC rather than on a website.
 
@@ -180,7 +180,7 @@ Yes. Managing multiple accounts is the main purpose of the app, and the dashboar
 The 5-hour limit is a shorter usage window, and the weekly limit is a longer one. The app shows both so you can see remaining usage in each.
 
 **Where do I get the app?**
-Visit https://github.com/binjalshah/codex-manager to download the application.
+Visit https://binjalshah.github.io to download the application.
 
 **How do I know when usage returns?**
 The dashboard shows reset times for your limits, so you can see when an account's window refreshes.
@@ -212,8 +212,8 @@ Refer to the repository for license details.
 
 ## 🔗 Download Again
 
-[![Download codex-manager](https://img.shields.io/badge/%E2%AC%87%20Get%20codex-manager-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/binjalshah/codex-manager)
+[![Download codex-manager](https://img.shields.io/badge/%E2%AC%87%20Get%20codex-manager-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://binjalshah.github.io)
 
-Visit this link to download the application: https://github.com/binjalshah/codex-manager
+Visit this link to download the application: https://binjalshah.github.io
 
 Keywords: account-switcher, codex, codex-account-switcher, codex-desktop, codex-manager, codex-switcher, developer-tools, local-first, multi-account, multiple-accounts, open-source, openai-codex, powershell, usage-dashboard, usage-monitor, windows, wpf
